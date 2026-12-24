@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RoyalFood - Premium vegetarian restaurant">
+  <title>RoyalFood | Pure Veg Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader"><div class="loader-logo">RF</div><p>RoyalFood</p></div>
+
+  <header class="navbar" id="navbar">
+    <a class="brand" href="#home"><span>RF</span><strong>Royal<span>Food</span></strong></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav id="navLinks">
+      <a class="active" href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact Us</a>
+      <a class="login-nav" href="login.html">Login</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn">🛒 <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <div class="hero-logo">RF</div>
+        <p class="eyebrow">PURE VEGETARIAN • ROYAL TASTE</p>
+        <h1>Taste the <span>Royalty</span><br>of Vegetarian Food</h1>
+        <p class="hero-sub">Fresh ingredients, authentic Indian flavours and a dining experience made with love.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#menu">Explore Menu</a>
+          <a class="btn outline" href="#about">Our Story</a>
+        </div>
+      </div>
+      <div class="scroll-hint">SCROLL <span>↓</span></div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">OUR SPECIALITIES</p>
+        <h2>Royal <span>Veg Menu</span></h2>
+        <p>From classic Indian favourites to delicious modern plates.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All</button>
+        <button class="filter" data-category="North Indian">North Indian</button>
+        <button class="filter" data-category="South Indian">South Indian</button>
+        <button class="filter" data-category="Rajasthani">Rajasthani</button>
+        <button class="filter" data-category="Gujarati">Gujarati</button>
+        <button class="filter" data-category="Chinese">Chinese</button>
+        <button class="filter" data-category="Dessert">Desserts</button>
+      </div>
+      <div class="food-grid" id="foodGrid"></div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="about-images reveal">
+        <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=900&q=80" alt="RoyalFood restaurant">
+        <img class="small-img" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80" alt="Restaurant interior">
+      </div>
+      <div class="about-content reveal">
+        <p class="eyebrow">ABOUT ROYALFOOD</p>
+        <h2>Where every meal feels <span>royal.</span></h2>
+        <p>RoyalFood is a premium vegetarian restaurant built around one simple idea: great food brings people together. We combine traditional Indian recipes with fresh ingredients and a modern presentation.</p>
+        <p>Whether it is a family dinner, a quick lunch or a special celebration, our team serves every plate with warmth, hygiene and a whole lot of flavour.</p>
+        <div class="stats">
+          <div><b class="counter" data-target="10">0</b><small>+ Years</small></div>
+          <div><b class="counter" data-target="50">0</b><small>+ Dishes</small></div>
+          <div><b class="counter" data-target="10">0</b><small>K+ Guests</small></div>
+          <div><b class="counter" data-target="48">0</b><small>★ Rating</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="section-head reveal">
+        <p class="eyebrow">WHAT WE OFFER</p>
+        <h2>Our Royal <span>Services</span></h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal"><i>🍽️</i><h3>Dine-In</h3><p>Comfortable family-friendly dining with a premium atmosphere.</p></article>
+        <article class="service-card reveal"><i>🛵</i><h3>Home Delivery</h3><p>Fresh vegetarian food delivered hot to your doorstep.</p></article>
+        <article class="service-card reveal"><i>📦</i><h3>Takeaway</h3><p>Order ahead and pick up your favourite dishes quickly.</p></article>
+        <article class="service-card reveal"><i>🎉</i><h3>Party & Catering</h3><p>Delicious vegetarian catering for birthdays, weddings and events.</p></article>
+        <article class="service-card reveal"><i>👨‍🍳</i><h3>Special Thali</h3><p>Authentic regional thalis packed with variety and flavour.</p></article>
+        <article class="service-card reveal"><i>🏢</i><h3>Corporate Catering</h3><p>Reliable food service for meetings and corporate events.</p></article>
+      </div>
+    </section>
+
+    <section class="experience section">
+      <div class="experience-box reveal">
+        <p class="eyebrow">THE ROYAL EXPERIENCE</p>
+        <h2>Fresh. Authentic. <span>Unforgettable.</span></h2>
+        <p>From our hygienic kitchen to your table, every detail is designed to make your visit special.</p>
+        <a href="#contact" class="btn primary">Book / Enquire</a>
+      </div>
+    </section>
+
+    <section class="section reviews">
+      <div class="section-head reveal">
+        <p class="eyebrow">HAPPY GUESTS</p><h2>What People <span>Say</span></h2>
+      </div>
+      <div class="review-grid">
+        <article class="review reveal"><div>★★★★★</div><p>“Amazing vegetarian food and a beautiful ambience. The paneer was absolutely delicious!”</p><b>— Rahul Sharma</b></article>
+        <article class="review reveal"><div>★★★★★</div><p>“Perfect place for family dinner. Service was quick and the Rajasthani thali was superb.”</p><b>— Priya Verma</b></article>
+        <article class="review reveal"><div>★★★★★</div><p>“RoyalFood really lives up to its name. Great taste, hygiene and friendly staff.”</p><b>— Aman Singh</b></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-info reveal">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Visit <span>RoyalFood</span></h2>
+        <p>Come hungry, leave happy. We would love to serve you.</p>
+        <div class="details">
+          <p>📍 <b>Address:</b> , India</p>
+          <p>📞 <b>Phone:</b> +91 8573882431</p>
+          <p>✉️ <b>Email:</b> hello@royalfood.in</p>
+          <p>🕒 <b>Hours:</b> 11:00 AM – 11:00 PM</p>
+        </div>
+        <div class="socials">
+          <a href="https://wa.me/918573882431" target="_blank">WhatsApp</a>
+          <a href="#" target="_blank">YouTube</a>
+          <a href="#" target="_blank">Facebook</a>
+          <a href="#" target="_blank">Instagram</a>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm" action="index.php">
+        <input required type="text" placeholder="Your Name">
+        <input required type="email" placeholder="Email Address">
+        <input type="tel" placeholder="Phone Number">
+        <input type="text" placeholder="Subject">
+        <textarea required rows="5" placeholder="Your Message"></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer><div class="brand"><span>RF</span><strong>Royal<span>Food</span></strong></div><p>Pure vegetarian food • Made with love. crafted by Bhanu</p><p>© 2026 RoyalFood. All Rights Reserved.</p></footer>
+
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-head"><h2>Your Cart</h2><button id="closeCart">✕</button></div>
+    <div id="cartItems"></div>
+    <div class="cart-total"><span>Total</span><b id="cartTotal">₹0</b></div>
+    <button class="btn primary checkout" id="checkout">Checkout</button>
+  </aside>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <div class="modal" id="orderModal">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">✕</button>
+      <h2>Complete Your Order</h2>
+      <form id="orderForm">
+        <input required placeholder="Full Name">
+        <input required type="tel" placeholder="Mobile Number">
+        <textarea required placeholder="Delivery Address"></textarea>
+        <button class="btn primary">Place Order</button>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
